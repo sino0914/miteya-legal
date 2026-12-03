@@ -1,0 +1,17 @@
+:root { color-scheme: light dark; --accent: #7b1fa2; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Noto Sans TC", "Microsoft JhengHei", sans-serif; line-height: 1.7; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 48px; }
+h1 { color: var(--accent); font-size: 1.6rem; }
+h2 { margin-top: 2rem; font-size: 1.2rem; border-bottom: 1px solid #8884; padding-bottom: .25rem; }
+h3 { font-size: 1.05rem; }
+a { color: var(--accent); }
+footer { margin-top: 3rem; font-size: .9rem; opacity: .8; }
+form { display: grid; gap: 12px; margin-top: 1rem; }
+label { font-weight: 600; }
+input, textarea, button { font: inherit; padding: 10px 12px; border-radius: 8px; border: 1px solid #8886; }
+button { background: var(--accent); color: #fff; border: none; cursor: pointer; }
+button:disabled { opacity: .6; }
+.notice { padding: 12px; border-radius: 8px; background: #7b1fa21a; }
+.error { background: #c628281a; }
+@media (prefers-color-scheme: dark) { :root { --accent: #ce93d8; } }
